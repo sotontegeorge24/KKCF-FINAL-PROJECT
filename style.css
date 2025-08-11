@@ -1,8 +1,8 @@
 h1 {
-  height: 20%;
-  width: 20%;
+  height: auto;
+  width: auto;
   font-family: montagu slap;
-  font-size: 17px;
+  font-size: 25px;
   color:#0433ff;
   text-align: center;
   
@@ -53,5 +53,10 @@ IMG_6002.jpeg {
   
 .main title{
   text-align: center;
-  justif
+  justify-content: center;
 }
+  .navbar .row .col{
+    border: 10px solid #0433ff;
+    padding: 10px;
+    border-radius: 8px;
+  }
